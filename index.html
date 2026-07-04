@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskFlow Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="todo-card">
+
+        <h1>🚀 TaskFlow Pro</h1>
+<p class="subtitle">
+    Organize, Prioritize & Achieve More
+</p>
+        <p id="greeting"></p>
+
+        <!-- Progress -->
+        <div class="progress-section">
+            <h3>Task Progress</h3>
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+            <span id="progressText">0% Completed</span>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-section">
+
+            <input type="text"
+                   id="taskInput"
+                   placeholder="Enter a task">
+
+            <input type="datetime-local"
+                   id="taskDateTime">
+
+            <select id="priority">
+                <option value="High">🔴 High</option>
+                <option value="Medium">🟡 Medium</option>
+                <option value="Low">🟢 Low</option>
+            </select>
+
+            <select id="category">
+                <option value="Study">📚 Study</option>
+                <option value="Work">💼 Work</option>
+                <option value="Personal">🏠 Personal</option>
+                <option value="Health">🏋️ Health</option>
+            </select>
+
+            <button id="addTaskBtn">Add Task</button>
+
+        </div>
+
+        <!-- Search -->
+         <select id="taskFilter">
+    <option value="all">🔍 Search Tasks</option>
+    <option value="completed">✅ Completed Tasks</option>
+    <option value="pending">⏳ Pending Tasks</option>
+    <option value="high">🔴 High Priority</option>
+    <option value="medium">🟡 Medium Priority</option>
+    <option value="low">🟢 Low Priority</option>
+</select>
+
+
+        <!-- Filters -->
+        <div class="filters">
+            <button class="filter-btn" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+
+            <div class="stat-box">
+                <h3 id="totalTasks">0</h3>
+                <p>Total</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="completedTasks">0</h3>
+                <p>Completed</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="pendingTasks">0</h3>
+                <p>Pending</p>
+            </div>
+
+        </div>
+
+        <!-- Tasks -->
+        <ul id="taskList"></ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
